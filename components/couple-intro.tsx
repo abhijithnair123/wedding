@@ -14,7 +14,7 @@ export function CoupleIntro() {
           <div className="space-y-6">
             <div className="relative">
               <div className="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-primary/20 shadow-lg">
-                <img src="/abhijith.jpg" alt="Abhijith - Groom" className="w-full h-full object-cover filter blur-[0.5px] transition-all duration-300 hover:blur-[0px] hover:scale-105" />
+                <img src="/abhijith.JPG" alt="Abhijith - Groom" className="w-full h-full object-cover filter blur-[0.5px] transition-all duration-300 hover:blur-[0px] hover:scale-105" />
               </div>
               <div className="absolute -top-2 -right-2 w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
                 <Heart className="w-6 h-6 text-primary" />
@@ -32,7 +32,7 @@ export function CoupleIntro() {
           <div className="space-y-6">
             <div className="relative">
               <div className="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-accent/20 shadow-lg">
-                <img src="/aishu.jpg" alt="Aishwarya - Bride" className="w-full h-full object-cover filter blur-[0.5px] transition-all duration-300 hover:blur-[0px] hover:scale-105" />
+                <img src="/aishu.JPG" alt="Aishwarya - Bride" className="w-full h-full object-cover filter blur-[0.5px] transition-all duration-300 hover:blur-[0px] hover:scale-105" />
               </div>
               <div className="absolute -top-2 -left-2 w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center">
                 <Heart className="w-6 h-6 text-accent" />

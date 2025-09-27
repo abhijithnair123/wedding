@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils"
 
 const navigation = [
   { name: "Home", href: "/", icon: Home },
-  { name: "Engagement", href: "/engagement", icon: Users },
-  { name: "Wedding", href: "/wedding", icon: Calendar },
+  // { name: "Engagement", href: "/engagement", icon: Users },
+  // { name: "Wedding", href: "/wedding", icon: Calendar },
   { name: "Gallery", href: "/gallery", icon: ImageIcon },
 ]
 
@@ -30,6 +30,7 @@ export function Navigation() {
               return (
                 <Link
                   key={item.name}
+                  title={item.name}
                   href={item.href}
                   className={cn(
                     "flex items-center space-x-2 px-3 py-2 rounded-lg transition-all duration-200",
@@ -39,7 +40,7 @@ export function Navigation() {
                   )}
                 >
                   <Icon className="w-4 h-4" />
-                  <span className="text-sm font-medium">{item.name}</span>
+                  {/* <span className="text-sm font-medium">{item.name}</span> */}
                 </Link>
               )
             })}
